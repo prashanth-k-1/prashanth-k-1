@@ -1,16 +1,21 @@
-## Hi there 👋
+## Hi, I'm Prashanth 👋
 
-<!--
-**prashanth-k-1/prashanth-k-1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Design engineer obsessed with pixel perfection and building meaningful products.
 
-Here are some ideas to get you started:
+I build production-grade, multi-tenant SaaS platforms with a strong focus on
+clean UI, real-time systems, and scalable backend architecture.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I work with
+- **Frontend:** React, Vite, Tailwind CSS
+- **Backend:** PostgreSQL (RLS), Supabase, REST APIs
+- **Systems:** Real-time workflows, WebSockets, event-driven design
+- **Engineering:** Testing-first development, performance tuning, secure auth
+
+### Featured Project
+**Praahis** — Multi-tenant Restaurant Management SaaS  
+A full-stack platform handling QR ordering, kitchen workflows, payments, and analytics at scale.
+
+### Links
+- 🌐 Portfolio: https://prashanth-k-r.vercel.app  
+- 💼 LinkedIn: https://linkedin.com/in/cprashanthkr  
+- 🧠 GitHub: https://github.com/prashanth-k-1
