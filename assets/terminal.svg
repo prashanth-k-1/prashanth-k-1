@@ -57,10 +57,10 @@
     <rect class="type" x="74" y="174" width="130" height="22" fill="#0D1117" style="--t:.7s;--n:13;--w:130px;animation-delay:3.3s"/>
   </g>
   <g class="show" style="animation-delay:4.2s">
-    <text x="40" y="216" class="m k">orbit/</text>
-    <text x="150" y="216" class="m k">praahis/</text>
-    <text x="278" y="216" class="m k">autonomous-agent/</text>
-    <text x="478" y="216" class="m k">portfolio/</text>
+    <text x="40" y="216" class="m k">praahis/</text>
+    <text x="150" y="216" class="m k">orbit/</text>
+    <text x="240" y="216" class="m k">no40-tray/</text>
+    <text x="370" y="216" class="m k">autonomous-agent/</text>
   </g>
 
   <!-- 4: motto -->
