@@ -23,7 +23,7 @@ I care about the small things: spacing, motion, and how an app *feels*.
 I build products end to end, from a clean UI down to real-time backends.
 
 - 🛰️&nbsp; Right now: **[Orbit](https://github.com/prashanth-k-1/orbit)**, an Apple-style link between an Android phone and a Mac
-- 🍽️&nbsp; Built **Praahis**, a multi-tenant restaurant SaaS (QR ordering, kitchen flow, payments, analytics)
+- 🍽️&nbsp; Built **[Praahis](https://github.com/prashanth-k-1/praahis)**, a complete restaurant OS (QR ordering, kitchen display, POS, smart inventory)
 - 🤖&nbsp; Playing with **AI agents** that plan, use tools and fix their own mistakes
 - 📍&nbsp; Tirupati, India
 
@@ -53,6 +53,7 @@ I build products end to end, from a clean UI down to real-time backends.
 </p>
 
 #### More
+- 🍽️ **[Praahis](https://github.com/prashanth-k-1/praahis)**: a complete restaurant OS. Six live apps for guests, waiters, kitchen, cashier, managers and owners, with smart inventory ([live site](https://praahis.vercel.app))
 - 🤖 **[autonomous-agent](https://github.com/prashanth-k-1/autonomous-agent)**: an AI agent that plans a goal, uses tools, fixes its own failures and writes a report
 - 🎨 **[Portfolio](https://github.com/prashanth-k-1/Portfolio)**: my personal site, live at [prashanth-k-r.vercel.app](https://prashanth-k-r.vercel.app)
 
