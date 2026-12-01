@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="240" viewBox="0 0 840 240" role="img" aria-label="Orbit: Android phone and Mac linked">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D1117"/>
+      <stop offset="1" stop-color="#05101F"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#087AFF" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#087AFF" stop-opacity="0"/>
+    </radialGradient>
+    <path id="arc" d="M250 120 C 340 30, 500 30, 590 120"/>
+    <path id="arcBack" d="M590 120 C 500 210, 340 210, 250 120"/>
+  </defs>
+  <style>
+    .t { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Inter, Helvetica, Arial, sans-serif; }
+    .line { stroke: #087AFF; stroke-opacity: .35; stroke-width: 1.5; fill: none; stroke-dasharray: 4 7; animation: flow 2.4s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -44; } }
+    .pulse { transform-origin: center; transform-box: fill-box; animation: pulse 2.6s ease-out infinite; }
+    .pulse.d { animation-delay: 1.3s; }
+    @keyframes pulse { 0% { transform: scale(.6); opacity: .7; } 100% { transform: scale(1.8); opacity: 0; } }
+    .blink { animation: blink 3.2s ease-in-out infinite; }
+    @keyframes blink { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
+  </style>
+
+  <rect x="1" y="1" width="838" height="238" rx="20" fill="url(#bg)" stroke="#1F2937"/>
+  <ellipse cx="420" cy="120" rx="230" ry="90" fill="url(#glow)"/>
+
+  <!-- link arcs -->
+  <use href="#arc" class="line"/>
+  <use href="#arcBack" class="line"/>
+
+  <!-- travelling packets -->
+  <circle r="5" fill="#087AFF">
+    <animateMotion dur="2.6s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines=".45 0 .55 1"><mpath href="#arc"/></animateMotion>
+  </circle>
+  <circle r="4" fill="#FFFFFF" fill-opacity=".9">
+    <animateMotion dur="2.6s" begin="1.3s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="spline" keySplines=".45 0 .55 1"><mpath href="#arcBack"/></animateMotion>
+  </circle>
+
+  <!-- phone -->
+  <g transform="translate(176 58)">
+    <circle cx="36" cy="62" r="44" fill="none" stroke="#087AFF" stroke-width="1.5" class="pulse"/>
+    <circle cx="36" cy="62" r="44" fill="none" stroke="#087AFF" stroke-width="1.5" class="pulse d"/>
+    <rect x="0" y="0" width="72" height="124" rx="14" fill="#000" stroke="#3A4250" stroke-width="2"/>
+    <rect x="6" y="6" width="60" height="112" rx="9" fill="#0B1424"/>
+    <circle cx="36" cy="13" r="2.5" fill="#3A4250"/>
+    <rect x="14" y="30" width="44" height="8" rx="4" fill="#087AFF" class="blink"/>
+    <rect x="14" y="46" width="34" height="6" rx="3" fill="#2A3342"/>
+    <rect x="14" y="58" width="40" height="6" rx="3" fill="#2A3342"/>
+  </g>
+
+  <!-- mac -->
+  <g transform="translate(560 66)">
+    <circle cx="70" cy="50" r="52" fill="none" stroke="#087AFF" stroke-width="1.5" class="pulse d"/>
+    <rect x="8" y="0" width="124" height="84" rx="8" fill="#000" stroke="#3A4250" stroke-width="2"/>
+    <rect x="14" y="6" width="112" height="72" rx="4" fill="#0B1424"/>
+    <rect x="48" y="9" width="44" height="10" rx="5" fill="#000" stroke="#087AFF" stroke-opacity=".6"/>
+    <circle cx="56" cy="14" r="2" fill="#087AFF" class="blink"/>
+    <circle cx="62" cy="14" r="2" fill="#087AFF" class="blink"/>
+    <path d="M0 88 H140 L132 96 H8 Z" fill="#1A2130" stroke="#3A4250" stroke-width="1.5"/>
+  </g>
+
+  <!-- labels -->
+  <text x="420" y="118" text-anchor="middle" class="t" font-size="34" font-weight="700" fill="#FFFFFF">Orbit</text>
+  <text x="420" y="144" text-anchor="middle" class="t" font-size="14" fill="#8B949E">Android ↔ Mac, Apple-style · no cloud</text>
+</svg>
